@@ -1,0 +1,21 @@
+# GitHub repo metadata for freebase-cloud/claude-desktop-database
+
+DESCRIPTION (About field / Google title tag):
+Claude Desktop database setup — connect Claude Desktop to a free cloud database in about a minute
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (12):
+claude
+claude-desktop
+anthropic
+database
+mcp
+connectors
+free-database
+postgres
+mongodb
+redis
+model-context-protocol
+dbaas

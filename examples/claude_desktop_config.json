@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "garden": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://freebase.cloud/api/mcp/YOUR_TOKEN",
+        "--transport",
+        "http-only"
+      ]
+    }
+  }
+}
